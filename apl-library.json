@@ -1,0 +1,20 @@
+{
+  "name": "oslo_versionedobjects",
+  "package": "oslo.versionedobjects",
+  "version": "1.0.0",
+  "title": "مكتبة oslo_versionedobjects — مكتبة oslo_versionedobjects للغة APL للغة APL",
+  "description": "مكتبة oslo_versionedobjects للغة APL. كلمات عربية للغة APL تلف حزمة oslo_versionedobjects.",
+  "entry": "oslo_versionedobjects_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oslo.versionedobjects"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oslo_versionedobjects"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oslo_versionedobjects"
+}
